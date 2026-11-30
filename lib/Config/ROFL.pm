@@ -1,5 +1,5 @@
 package Config::ROFL;
-our $VERSION = '1.09';
+our $VERSION = '1.12';
 
 use strict;
 use warnings;
