@@ -5,7 +5,7 @@ use warnings;
 name 'Config-ROFL';
 abstract 'Yet another config module';
 author q{Nicolas Mendoza <mendoza@pvv.ntnu.no>};
-license 'perl';
+license 'restrictive';
 repository 'https://github.com/nicomen/config-rofl';
 bugtracker 'https://github.com/nicomen/config-rofl/issues';
 version_from 'lib/Config/ROFL.pm';

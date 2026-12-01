@@ -1,6 +1,7 @@
 Revision history for Config-ROFL
 
-Unreleased
+1.13  2026-12-01
+    - The license is now the MIT NON-AI License; see LICENSE.
     - Fix: the module's $VERSION matches the distribution again; it was
       stuck at 1.09.
     - New: a README, and META links to the GitHub repository and issues.
