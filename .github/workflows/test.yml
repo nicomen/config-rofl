@@ -48,5 +48,5 @@ jobs:
   release:
     needs: build
     if: startsWith(github.ref, 'refs/tags/v')
-    uses: nicomen/perl-matrix/.github/workflows/cpan-release.yml@main
+    uses: nicomen/perl-matrix/.github/workflows/cpan-release.yml@v1
     secrets: inherit
